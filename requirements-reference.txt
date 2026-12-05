@@ -1,0 +1,11 @@
+# Reference only: use packages already available in your lab; do not install blindly.
+pandas
+numpy
+scikit-learn
+mlflow
+prefect
+fastapi
+uvicorn
+pydantic
+pytest
+httpx

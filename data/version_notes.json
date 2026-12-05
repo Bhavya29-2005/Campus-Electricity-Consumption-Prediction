@@ -1,0 +1,6 @@
+{
+  "V1": "300 regular academic/weather records",
+  "V2": "V1 plus 120 summer records (420 total)",
+  "holdout": "30 regular + 30 summer records, excluded from fitting",
+  "target": "electricity_kwh"
+}
